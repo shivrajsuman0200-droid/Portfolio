@@ -24,7 +24,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 
 ul { list-style: none; }
 
-/* ---------- Navigation ---------- */
 nav {
     position: sticky;
     top: 0;
@@ -46,7 +45,7 @@ nav ul { display: flex; flex-wrap: wrap; gap: 8px 32px; font-size: 14px; }
 nav li { transition: transform 0.3s; }
 nav li:hover { transform: scale(1.1); }
 
-/* ---------- Hero ---------- */
+
 .hero {
     display: flex;
     flex-wrap: wrap;
@@ -89,7 +88,6 @@ h1 { margin: 16px 0; font: 700 clamp(32px, 4.5vw, 48px)/1.2 var(--heading); }
 .black-button { background: var(--background); color: var(--white); }
 .White-button:hover, .black-button:hover { transform: scale(1.05); }
 
-/* ---------- Code window ---------- */
 .hero-right { flex: 1 1 320px; max-width: 450px; min-width: 0; }
 
 .nav1 {
@@ -125,7 +123,7 @@ code { font-family: var(--mono); font-size: 15px; }
 .gray1, .blue2, #red2 { padding-left: 30px; }
 #green1 { padding-left: 60px; }
 
-/* ---------- Shared section styles ---------- */
+
 main > section:not(.hero), main > div { padding: 64px var(--gutter) 0; }
 
 .green-sub { color: var(--green); font: small var(--mono); }
@@ -134,7 +132,7 @@ h2 { margin: 4px 0 24px; font: 300 clamp(28px, 4vw, 40px)/1.2 var(--heading); }
 
 .CapSmallText { color: var(--gray); font-size: 11px; letter-spacing: 3px; }
 
-/* ---------- About ---------- */
+
 #aboutText { max-width: 75ch; color: var(--gray); font-weight: 300; }
 
 .gray-box {
@@ -146,7 +144,7 @@ h2 { margin: 4px 0 24px; font: 300 clamp(28px, 4vw, 40px)/1.2 var(--heading); }
 .gray-box div { padding: 16px; text-align: center; background: var(--card); border-radius: 4px; }
 .gray-box h3 { font: 600 16px var(--heading); }
 
-/* ---------- Skills ---------- */
+
 .Skill-box { margin-bottom: 32px; }
 .Skill-box p { margin-bottom: 8px; }
 .Skill-box div { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -159,11 +157,10 @@ h2 { margin: 4px 0 24px; font: 300 clamp(28px, 4vw, 40px)/1.2 var(--heading); }
     font: small var(--mono);
 }
 
-/* ---------- Projects ---------- */
 .proj { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; }
 .project { min-height: 150px; background: var(--card); border-radius: 7px; }
 
-/* ---------- Currently exploring ---------- */
+
 .currentlyWorking h2 { margin-bottom: 24px; }
 #current_status ul { display: flex; flex-wrap: wrap; gap: 12px; }
 #current_status li {
@@ -174,10 +171,16 @@ h2 { margin: 4px 0 24px; font: 300 clamp(28px, 4vw, 40px)/1.2 var(--heading); }
     font: 300 15px var(--mono);
 }
 
-/* ---------- Contact ---------- */
-main > #contact { margin-top: 96px; padding-top: 64px; padding-bottom: 64px; background: var(--card); }
-#contact p { max-width: 75ch; margin-bottom: 24px; color: #ffffff8c; font: small/1.7 var(--mono); }
-#contact a { overflow-wrap: anywhere; }
+
+main > #contact { margin-top: 96px; padding-top: 72px; padding-bottom: 24px; background: #121216; border-top: 1px solid #313030; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 40px 80px; align-items: center; }
+#contact p { max-width: 55ch; color: var(--gray); font-weight: 300; }
+.contact-links { border-top: 1px solid #313030; }
+.contact-links li { border-bottom: 1px solid #313030; }
+.contact-links a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 20px 8px; color: var(--white); overflow-wrap: anywhere; transition: background 0.3s, color 0.3s; }
+.contact-links a span:first-child { color: var(--gray); }
+.contact-links a:hover { background: var(--card); color: var(--green); }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 64px; color: var(--gray); font-size: 13px; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
