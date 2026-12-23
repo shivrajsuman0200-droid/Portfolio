@@ -4,22 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio Website</title>
+    <meta name="description" content="Shivraj Suman — BTech Computer Science student and developer.">
+    <title>Shivraj Suman | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
         rel="stylesheet">
-    <style>
-
-
-    </style>
 </head>
 
 <body id="home">
     <nav>
-        <div id="logo">Shivraj Suman</div>
+        <a id="logo" href="#home">Shivraj Suman</a>
 
         <ul>
             <li><a href="#home">Home</a></li>
@@ -31,76 +29,69 @@
     </nav>
 
     <main>
+        <!-- Hero -->
         <section class="hero">
-            <span class="hero-left">
+            <div class="hero-left">
                 <span class="greenText">BTech CSE Student · Developer</span>
                 <h1>Hi, I'm Shivraj Suman.</h1>
-                <p>I'm a computer science student who enjoys building things, solving problems, and <br>learning how
-                    software works. Based in India, focused on backend efficiency and clean <br>user experiences.</p>
-                <br><br>
-                <button class="White-button" id="view-work">View My Work </button>
+                <p>
+                    I'm a computer science student who enjoys building things, solving problems, and
+                    learning how software works. Based in India, focused on backend efficiency and clean
+                    user experiences.
+                </p>
 
-                <button class="black-button">Contact Me</button>
-            </span>
-
-
-
-
-
-
-            <span>
-                <div class="hero-right">
-
-
-                    <div class="nav1">
-                        <div class="circles">
-                            <div class="red circle"></div>
-                            <div class="yellow circle"></div>
-                            <div class="green circle"></div>
-                        </div>
-                        <div>
-                            <code id="cpp-heading">portfolio.cpp</code>
-                        </div>
-                    </div>
-
-
-                    <div id="cpp">
-                        <div id="red1">
-                            <code>#include <iostream> </code><br>
-                            <code>using namespace std;</code>
-                        </div><br>
-                        <code class="blue1">int main() {</code> <br>
-                        <code class="gray1">string name = "Shivraj Suman";</code> <br>
-                        <code class="gray1">string role = "BTech CSE Student";</code> <br>
-                        <code class="gray1">bool passionate = true;</code> <br> <br>
-                        <code class="blue2">if (passionate) {</code> <br>
-                        <code id="green1">cout << "Building the future!" << endl;</code><br>
-                        <code class="blue2">}</code><br> <br>
-                        <code id="red2">return 0;</code> <br>
-                        <code class="blue1">}</code>
-
-
-                    </div>
-
+                <div class="hero-actions">
+                    <a class="White-button" href="#projects">View My Work</a>
+                    <a class="black-button" href="#contact">Contact Me</a>
                 </div>
-            </span>
-        </section>
-        <!-- hero section ends here  -->
+            </div>
 
-        <!-- about section begins -->
-        <section>
-            <div  id="about" class="green-sub">OVERVIEW</div>
+            <div class="hero-right">
+                <div class="nav1">
+                    <div class="circles">
+                        <span class="red circle"></span>
+                        <span class="yellow circle"></span>
+                        <span class="green circle"></span>
+                    </div>
+                    <code id="cpp-heading">portfolio.cpp</code>
+                    <span></span>
+                </div>
+
+                <div id="cpp">
+                    <div id="red1">
+                        <code>#include &lt;iostream&gt;</code><br>
+                        <code>using namespace std;</code>
+                    </div>
+                    <br>
+                    <code class="blue1">int main() {</code><br>
+                    <code class="gray1">string name = "Shivraj Suman";</code><br>
+                    <code class="gray1">string role = "BTech CSE Student";</code><br>
+                    <code class="gray1">bool passionate = true;</code><br><br>
+                    <code class="blue2">if (passionate) {</code><br>
+                    <code id="green1">cout &lt;&lt; "Building the future!" &lt;&lt; endl;</code><br>
+                    <code class="blue2">}</code><br><br>
+                    <code id="red2">return 0;</code><br>
+                    <code class="blue1">}</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about-section">
+            <div id="about" class="green-sub">OVERVIEW</div>
             <h2>A little about me</h2>
-            <p id="aboutText"> I've always been drawn to understanding how things work — especially computers. There's
-                something deeply satisfying about breaking a problem down, figuring out the logic behind it, and
-                building something that actually works. I'm currently pursuing my BTech in Computer Science &
-                Engineering, spending most of my time writing code, exploring how systems are designed, and working on
-                projects that challenge me to think clearly and build carefully.</p>
+            <p id="aboutText">
+                I've always been drawn to understanding how things work — especially computers. There's
+                something deeply satisfying about breaking a problem down, figuring out the logic behind it,
+                and building something that actually works. I'm currently pursuing my BTech in Computer Science
+                &amp; Engineering, spending most of my time writing code, exploring how systems are designed,
+                and working on projects that challenge me to think clearly and build carefully.
+            </p>
 
             <div class="gray-box">
                 <div>
                     <p class="CapSmallText">DEGREE</p>
-                    <h3>BTech CSE<h3>
+                    <h3>BTech CSE</h3>
                 </div>
                 <div>
                     <p class="CapSmallText">LOCATION</p>
@@ -108,170 +99,187 @@
                 </div>
                 <div>
                     <p class="CapSmallText">CURRENTLY LEARNING</p>
-                    <h3>DSA & Systems</h3>
+                    <h3>DSA &amp; Systems</h3>
                 </div>
                 <div>
                     <p class="CapSmallText">OPEN TO</p>
                     <h3>Collaboration</h3>
                 </div>
+            </div>
+        </section>
 
+        <!-- Skills -->
+        <section id="experties">
+            <div class="green-sub">EXPERTISE</div>
+            <h2>Skills &amp; Tools</h2>
+
+            <div class="Skill-box">
+                <p class="CapSmallText">PROGRAMMING</p>
+                <div class="skill-list">
+                    <div>Python</div>
+                    <div>C++</div>
+                    <div>JavaScript</div>
+                    <div>SQL</div>
+                </div>
             </div>
 
-  </section>
-            <div id="experties">
-                <div id="heading2">
-                    <div class="green-sub">EXPERTIES</div>
-                    <h2>Skills & Tools</h2>
+            <div class="Skill-box">
+                <p class="CapSmallText">WEB</p>
+                <div class="skill-list">
+                    <div>HTML</div>
+                    <div>CSS</div>
                 </div>
-
-
-                <div class="Skill-box">
-                    <p class="CapSmallText">PROGRAMMING</p>
-                    <div>
-                        <div>Python</div>
-                        <div>C++</div>
-                        <div>JavaScript</div>
-                        <div>SQL</div>
-                    </div>
-                </div>
-
-
-                <div class="Skill-box">
-                    <p class="CapSmallText">WEB</p>
-                    <div>
-                        <div>HTML</div>
-                        <div>CSS</div>  
-                    </div>
-
-
-                </div>
-                <div class="Skill-box">
-                    <p class="CapSmallText">TOOLS</p>
-                    <div>
-                        <div>Git</div>
-                        <div>GitHub</div>
-                        <div>Linux</div>
-                        <div>VS Code</div>
-                    </div>
-                </div>
-
-                <div class="Skill-box">
-                    <p class="CapSmallText">CS FUNDAMENTALS</p>
-                    <div>
-                        <div>Programming Fundamentals</div>
-                        <div>DSA</div>
-                        <div>Computing Systems</div>
-                        <div>System Design</div>
-                    </div>
-                </div>
-
-
             </div>
-      
 
-<div id="projects">
-    <div class="green-sub">RECENT PROJECTS</div>
-    <h2>Projects</h2>
-    <div class="proj">
-    <div class="project"></div>
-    <div class="project"></div>
-    <div class="project"></div>
-    <div class="project"></div>
-    <div class="project"></div>
-    </div>
-</div>
+            <div class="Skill-box">
+                <p class="CapSmallText">TOOLS</p>
+                <div class="skill-list">
+                    <div>Git</div>
+                    <div>GitHub</div>
+                    <div>Linux</div>
+                    <div>VS Code</div>
+                </div>
+            </div>
 
+            <div class="Skill-box">
+                <p class="CapSmallText">CS FUNDAMENTALS</p>
+                <div class="skill-list">
+                    <div>Programming Fundamentals</div>
+                    <div>DSA</div>
+                    <div>Computing Systems</div>
+                    <div>System Design</div>
+                </div>
+            </div>
+        </section>
 
-<div>
-    <div class="currentlyWorking">
-        <div class="green-sub">Exploring</div>
-        <h2>Currently Exploring</h2>
-    </div>
-    <div id="current_status">
-        <ul>
-            <li>DSA</li>
-            <li>System Design</li>
-            <li>Computing Systems</li>
-            <li>Frontend Development</li>
-            <li>Generative AI</li>
-            <li>Linux & Git</li>
-            <li>Professional Communication</li>
-        </ul>
-    </div>
-</div>
+        <!-- Projects -->
+        <section id="projects">
+            <div class="green-sub">SELECTED WORK</div>
+            <h2>Projects</h2>
 
+            <div class="proj">
+                <article class="project">
+                    <a class="project-preview"
+                       href="https://github.com/shivrajsuman0200-droid/todo-list-js"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="View Todo List project on GitHub">
+                        <img src="assets/todo-list-preview.webp"
+                             alt="Screenshot of the Todo List application">
+                    </a>
 
-<div id="contact">
-    <div>
-        <div class="green-sub">LET'S BUILD SOMETHING</div>
-        <h2>Get in Touch</h2>
-        <p>If you have an interesting idea, a problem worth solving, or a project that could use <br>another curious mind — I'd love to hear about it. Let's connect and create something <br>useful together.</p>
-    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span>01</span>
+                            <span>WEB DEVELOPMENT</span>
+                        </div>
+                        <h3>Todo List</h3>
+                        <p>
+                            A simple task manager to add tasks, mark them as complete,
+                            and remove tasks from the list.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a class="project-link"
+                           href="https://github.com/shivrajsuman0200-droid/todo-list-js"
+                           target="_blank" rel="noopener noreferrer">
+                            View source code <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
 
-    <div>
-        <div class="email"><a href="mailto:shivrajsuman0200@gmail.com">shivrajsuman0200@gmail.com</a></div>
-        <div class="github"><a href="https://github.com/shivrajsuman0200-droid">@shivrajsuman</a></div>
-        <div class="linkedin"><a href="http://linkedin.com/">/in/shivrajsuman</a></div>
-    </div>
+                <article class="project">
+                    <a class="project-preview"
+                       href="https://github.com/shivrajsuman0200-droid/Wikipeadia-Image-Search"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="View Wikimedia Image Search project on GitHub">
+                        <img src="assets/commons-image-search-preview.webp"
+                             alt="Screenshot of the Commons Index image search interface">
+                    </a>
 
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span>02</span>
+                            <span>API-BASED APPLICATION</span>
+                        </div>
+                        <h3>Wikimedia Image Search</h3>
+                        <p>
+                            An image discovery interface for exploring photographs,
+                            illustrations, and archival media from Wikimedia Commons.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Wikimedia</span>
+                        </div>
+                        <a class="project-link"
+                           href="https://github.com/shivrajsuman0200-droid/Wikipeadia-Image-Search"
+                           target="_blank" rel="noopener noreferrer">
+                            View source code <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
 
+        <!-- Currently exploring -->
+        <section>
+            <div class="currentlyWorking">
+                <div class="green-sub">EXPLORING</div>
+                <h2>Currently Exploring</h2>
+            </div>
+            <div id="current_status">
+                <ul>
+                    <li>DSA</li>
+                    <li>System Design</li>
+                    <li>Computing Systems</li>
+                    <li>Frontend Development</li>
+                    <li>Generative AI</li>
+                    <li>Linux &amp; Git</li>
+                    <li>Professional Communication</li>
+                </ul>
+            </div>
+        </section>
 
+        <!-- Contact -->
+        <section id="contact">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="green-sub">HAVE SOMETHING IN MIND?</div>
+                    <h2>Let's build something together.</h2>
+                    <p>
+                        I'm always interested in interesting ideas, challenging problems, and
+                        opportunities to create something useful with others.
+                    </p>
+                </div>
 
+                <div class="contact-links">
+                    <a href="mailto:shivrajsuman0200@gmail.com">
+                        <span>Email</span>
+                        <span>shivrajsuman0200@gmail.com ↗</span>
+                    </a>
 
+                    <a href="https://github.com/shivrajsuman0200-droid" target="_blank" rel="noopener noreferrer">
+                        <span>GitHub</span>
+                        <span>@shivrajsuman0200-droid ↗</span>
+                    </a>
 
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                        <span>LinkedIn</span>
+                        <span>Connect with me ↗</span>
+                    </a>
+                </div>
+            </div>
 
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+            <div class="footer-bottom">
+                <span>© 2026 Shivraj Suman</span>
+                <a href="#home">Back to top ↑</a>
+            </div>
+        </section>
     </main>
-
-
 </body>
 
 </html>
